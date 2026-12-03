@@ -1,0 +1,15 @@
+[package]
+name = "elytopia-webclient"
+version = "0.1.0"
+edition = "2021"
+description = "Elytopia client: a Rust browser window for elytopia.xyz and webplay."
+
+[dependencies]
+tao = "0.30"
+wry = "0.45"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
